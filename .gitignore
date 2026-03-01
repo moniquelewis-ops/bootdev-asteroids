@@ -11,3 +11,4 @@ wheels/
 
 # Part of lesson
 game_state.jsonl
+game_events.jsonl
